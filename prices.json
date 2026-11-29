@@ -798,6 +798,17 @@
      "base": 220000,
      "discountPrice": 206800
     }
+   },
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "ME 302호",
+    "price": 149000,
+    "listPrice": null,
+    "checkedAt": "2026-11-29",
+    "checkIn": "2026-12-08",
+    "checkOut": "2026-12-09",
+    "url": "https://nol.yanolja.com/stay/domestic/10048817?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
    }
   },
   "coco-summer": {
@@ -1814,6 +1825,17 @@
      "roomAvailable": true,
      "base": 380000
     }
+   },
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "HOUSE A동",
+    "price": 220000,
+    "listPrice": null,
+    "checkedAt": "2026-11-29",
+    "checkIn": "2026-12-08",
+    "checkOut": "2026-12-09",
+    "url": "https://nol.yanolja.com/stay/domestic/10064172?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
    }
   },
   "busan-solstay": {
@@ -1940,6 +1962,17 @@
      "roomAvailable": true,
      "base": 580000
     }
+   },
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "Poolvilla 301",
+    "price": 370000,
+    "listPrice": null,
+    "checkedAt": "2026-11-29",
+    "checkIn": "2026-12-08",
+    "checkOut": "2026-12-09",
+    "url": "https://nol.yanolja.com/stay/domestic/10070722?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
    }
   },
   "incheon-ondam": {
@@ -2006,6 +2039,17 @@
      "roomAvailable": false,
      "availableRoomsCount": 0
     }
+   },
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "독채",
+    "price": 470000,
+    "listPrice": null,
+    "checkedAt": "2026-11-29",
+    "checkIn": "2026-12-08",
+    "checkOut": "2026-12-09",
+    "url": "https://nol.yanolja.com/stay/domestic/10047595?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
    }
   },
   "ulsan-haveon": {
@@ -2043,6 +2087,17 @@
      "base": 219000,
      "discountPrice": 205860
     }
+   },
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "A동 101호",
+    "price": 169000,
+    "listPrice": null,
+    "checkedAt": "2026-11-29",
+    "checkIn": "2026-12-08",
+    "checkOut": "2026-12-09",
+    "url": "https://nol.yanolja.com/stay/domestic/10053271?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
    }
   },
   "ulsan-cape": {
@@ -2549,6 +2604,17 @@
      "base": 210000,
      "discountPrice": 189000
     }
+   },
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "101호",
+    "price": 95000,
+    "listPrice": null,
+    "checkedAt": "2026-11-29",
+    "checkIn": "2026-12-08",
+    "checkOut": "2026-12-09",
+    "url": "https://nol.yanolja.com/stay/domestic/10041559?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
    }
   },
   "tongyeong-badauigibun": {
@@ -2619,6 +2685,17 @@
      "roomAvailable": true,
      "base": 199000
     }
+   },
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "204",
+    "price": 139000,
+    "listPrice": null,
+    "checkedAt": "2026-11-29",
+    "checkIn": "2026-12-08",
+    "checkOut": "2026-12-09",
+    "url": "https://nol.yanolja.com/stay/domestic/10047521?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
    }
   },
   "andong-seorindang": {
@@ -3132,6 +3209,17 @@
      "roomAvailable": false,
      "availableRoomsCount": 0
     }
+   },
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "독채 풀빌라",
+    "price": 183600,
+    "listPrice": null,
+    "checkedAt": "2026-11-29",
+    "checkIn": "2026-12-08",
+    "checkOut": "2026-12-09",
+    "url": "https://nol.yanolja.com/stay/domestic/10063298?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
    }
   },
   "damyang-glise977": {
@@ -3234,6 +3322,17 @@
      "stockCount": 0,
      "roomAvailable": false
     }
+   },
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "A동",
+    "price": 250000,
+    "listPrice": null,
+    "checkedAt": "2026-11-29",
+    "checkIn": "2026-12-08",
+    "checkOut": "2026-12-09",
+    "url": "https://nol.yanolja.com/stay/domestic/10051362?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
    }
   },
   "cheongsong-hanokan": {
@@ -3623,6 +3722,17 @@
      "base": 450000,
      "discountPrice": 423000
     }
+   },
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "A1동",
+    "price": 208000,
+    "listPrice": null,
+    "checkedAt": "2026-11-29",
+    "checkIn": "2026-12-08",
+    "checkOut": "2026-12-09",
+    "url": "https://nol.yanolja.com/stay/domestic/10064767?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
    }
   },
   "sokcho-aoi": {
@@ -3864,6 +3974,17 @@
      "base": 289000,
      "discountPrice": 239000
     }
+   },
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "히멜 401호",
+    "price": 95000,
+    "listPrice": null,
+    "checkedAt": "2026-11-29",
+    "checkIn": "2026-12-08",
+    "checkOut": "2026-12-09",
+    "url": "https://nol.yanolja.com/stay/domestic/10051986?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
    }
   },
   "busan-merveille": {
@@ -3898,6 +4019,17 @@
      "stockCount": 0,
      "roomAvailable": false
     }
+   },
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "B202 자쿠지온수무료",
+    "price": 160000,
+    "listPrice": null,
+    "checkedAt": "2026-11-29",
+    "checkIn": "2026-12-08",
+    "checkOut": "2026-12-09",
+    "url": "https://nol.yanolja.com/stay/domestic/10070215?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
    }
   },
   "busan-villade-yeonhwa": {
@@ -4354,6 +4486,17 @@
      "base": 199000,
      "discountPrice": 168354
     }
+   },
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "202 오션뷰스파",
+    "price": 105000,
+    "listPrice": null,
+    "checkedAt": "2026-11-29",
+    "checkIn": "2026-12-08",
+    "checkOut": "2026-12-09",
+    "url": "https://nol.yanolja.com/stay/domestic/10053877?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
    }
   },
   "gangneung-stay-momo": {
@@ -4425,6 +4568,17 @@
      "base": 399000,
      "discountPrice": 337554
     }
+   },
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "강릉채 D",
+    "price": 179000,
+    "listPrice": null,
+    "checkedAt": "2026-11-29",
+    "checkIn": "2026-12-08",
+    "checkOut": "2026-12-09",
+    "url": "https://nol.yanolja.com/stay/domestic/10060752?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
    }
   },
   "gangneung-we-pension": {
@@ -4495,6 +4649,17 @@
      "roomAvailable": true,
      "base": 169500
     }
+   },
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "201",
+    "price": 77900,
+    "listPrice": null,
+    "checkedAt": "2026-11-29",
+    "checkIn": "2026-12-08",
+    "checkOut": "2026-12-09",
+    "url": "https://nol.yanolja.com/stay/domestic/10047492?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
    }
   }
  }

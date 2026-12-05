@@ -21,10 +21,10 @@
     "room": "PREMIRE B",
     "price": 225000,
     "listPrice": null,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10046591?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10046591?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -163,17 +163,6 @@
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/70129",
    "discountPrice": 106000,
    "discountRate": 0.1,
-   "compare": {
-    "partner": "NOL",
-    "partnerFull": "NOL(야놀자)",
-    "room": "301호",
-    "price": 119000,
-    "listPrice": 145000,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10045055?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
-   },
    "availability": {
     "weekday": {
      "checkIn": "2026-12-15",
@@ -445,10 +434,10 @@
     "room": "청운",
     "price": 142500,
     "listPrice": 150000,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10065743?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10065743?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -525,10 +514,10 @@
     "room": "쏠비치",
     "price": 229000,
     "listPrice": 270000,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10060228?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10060228?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -623,6 +612,17 @@
      "roomAvailable": true,
      "base": 359000
     }
+   },
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "101",
+    "price": 150000,
+    "listPrice": 250000,
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10061060?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    }
   },
   "exp-pool-ori": {
@@ -657,6 +657,17 @@
      "stockCount": 0,
      "roomAvailable": false
     }
+   },
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "401",
+    "price": 259000,
+    "listPrice": 549000,
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10059249?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    }
   },
   "sosojeong-house": {
@@ -708,10 +719,10 @@
     "room": "물멍물멍",
     "price": 199000,
     "listPrice": 259000,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10061170?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10061170?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -754,10 +765,10 @@
     "room": "ME 302호",
     "price": 149000,
     "listPrice": 270000,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10048817?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10048817?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -887,6 +898,17 @@
      "stockCount": 0,
      "roomAvailable": false
     }
+   },
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "담채",
+    "price": 297000,
+    "listPrice": 330000,
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10062035?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    }
   },
   "sumiyeonga-house": {
@@ -938,10 +960,10 @@
     "room": "43평 독채 풀빌라",
     "price": 364000,
     "listPrice": null,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10064080?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10064080?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -984,10 +1006,10 @@
     "room": "선화",
     "price": 130950,
     "listPrice": null,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/1000105000?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/1000105000?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -1030,10 +1052,10 @@
     "room": "107호",
     "price": 125000,
     "listPrice": 155000,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10061089?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10061089?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -1286,10 +1308,10 @@
     "room": "401 프론트 오션 디럭스",
     "price": 224000,
     "listPrice": null,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10056792?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09",
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10056792?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16",
     "note": "NOL 302 하프오션 240,000원이 최저, 401은 280,000원"
    },
    "availability": {
@@ -1366,10 +1388,10 @@
     "room": "구릉연가",
     "price": 280000,
     "listPrice": null,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10046742?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10046742?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -1409,12 +1431,12 @@
     "partner": "NOL",
     "partnerFull": "NOL(야놀자)",
     "room": "레이드백 Small",
-    "price": 196000,
+    "price": 163000,
     "listPrice": null,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10044985?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09",
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10044985?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16",
     "note": "NOL·여기어때 모두 레이드백 Small 196,000원 동일"
    },
    "availability": {
@@ -1585,6 +1607,17 @@
      "stockCount": 0,
      "roomAvailable": false
     }
+   },
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "쟈스민",
+    "price": 196550,
+    "listPrice": null,
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10062492?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    }
   },
   "podo-deluxe-west": {
@@ -1630,10 +1663,10 @@
     "room": "2층독채",
     "price": 336000,
     "listPrice": null,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10063362?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10063362?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -1772,12 +1805,12 @@
     "partner": "NOL",
     "partnerFull": "NOL(야놀자)",
     "room": "HOUSE A동",
-    "price": 199000,
+    "price": 220000,
     "listPrice": 250000,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10064172?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10064172?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -1816,12 +1849,12 @@
     "partner": "NOL",
     "partnerFull": "NOL(야놀자)",
     "room": "301- POOL",
-    "price": 195400,
-    "listPrice": 202000,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10051686?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09",
+    "price": 170300,
+    "listPrice": 176000,
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10051686?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16",
     "note": "수영장 이용료 50,000원 현장 별도(양쪽 동일)"
    },
    "availability": {
@@ -1865,12 +1898,12 @@
     "partner": "NOL",
     "partnerFull": "NOL(야놀자)",
     "room": "401",
-    "price": 180000,
+    "price": 200000,
     "listPrice": 220000,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10042021?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10042021?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -1915,10 +1948,10 @@
     "room": "Poolvilla 301",
     "price": 370000,
     "listPrice": null,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10070722?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10070722?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -1995,10 +2028,10 @@
     "room": "독채",
     "price": 470000,
     "listPrice": null,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10047595?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10047595?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -2039,10 +2072,10 @@
     "room": "A동 101호",
     "price": 169000,
     "listPrice": 230000,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10053271?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10053271?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -2213,17 +2246,6 @@
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/71125",
    "discountPrice": 172085,
    "discountRate": 0.09,
-   "compare": {
-    "partner": "NOL",
-    "partnerFull": "NOL(야놀자)",
-    "room": "C타입",
-    "price": 180000,
-    "listPrice": 280000,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10060346?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
-   },
    "availability": {
     "weekday": {
      "checkIn": "2026-12-15",
@@ -2540,10 +2562,10 @@
     "room": "101호",
     "price": 99000,
     "listPrice": 290000,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10041559?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10041559?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -2620,10 +2642,10 @@
     "room": "204",
     "price": 139000,
     "listPrice": 202200,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10047521?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10047521?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -3142,10 +3164,10 @@
     "room": "독채 풀빌라",
     "price": 183600,
     "listPrice": null,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10063298?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10063298?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -3256,10 +3278,10 @@
     "room": "A동",
     "price": 250000,
     "listPrice": null,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10051362?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10051362?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -3639,12 +3661,12 @@
     "partner": "NOL",
     "partnerFull": "NOL(야놀자)",
     "room": "A1동",
-    "price": 250000,
+    "price": 253000,
     "listPrice": null,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10064767?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10064767?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -3896,12 +3918,12 @@
     "partner": "NOL",
     "partnerFull": "NOL(야놀자)",
     "room": "히멜 401호",
-    "price": 95000,
-    "listPrice": null,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10051986?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "price": 139000,
+    "listPrice": 189000,
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10051986?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -3937,17 +3959,6 @@
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/84663",
    "discountPrice": 129600,
    "discountRate": 0.19,
-   "compare": {
-    "partner": "NOL",
-    "partnerFull": "NOL(야놀자)",
-    "room": "B202 자쿠지온수무료",
-    "price": 144000,
-    "listPrice": 160000,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10070215?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
-   },
    "availability": {
     "weekday": {
      "checkIn": "2026-12-15",
@@ -4391,12 +4402,12 @@
     "partner": "NOL",
     "partnerFull": "NOL(야놀자)",
     "room": "202 오션뷰스파",
-    "price": 79000,
-    "listPrice": 389000,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10053877?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "price": 105000,
+    "listPrice": null,
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10053877?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {
@@ -4468,17 +4479,6 @@
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/82573",
    "discountPrice": null,
    "discountRate": null,
-   "compare": {
-    "partner": "NOL",
-    "partnerFull": "NOL(야놀자)",
-    "room": "강릉채 D",
-    "price": 179000,
-    "listPrice": 709000,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10060752?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
-   },
    "availability": {
     "weekday": {
      "checkIn": "2026-12-15",
@@ -4550,12 +4550,12 @@
     "partner": "NOL",
     "partnerFull": "NOL(야놀자)",
     "room": "201",
-    "price": 77900,
-    "listPrice": 113000,
-    "checkedAt": "2026-12-05",
-    "checkIn": "2026-12-08",
-    "checkOut": "2026-12-09",
-    "url": "https://nol.yanolja.com/stay/domestic/10047492?adultCount=2&checkInDate=2026-12-08&checkOutDate=2026-12-09"
+    "price": 113000,
+    "listPrice": null,
+    "checkedAt": "2026-12-06",
+    "checkIn": "2026-12-15",
+    "checkOut": "2026-12-16",
+    "url": "https://nol.yanolja.com/stay/domestic/10047492?adultCount=2&checkInDate=2026-12-15&checkOutDate=2026-12-16"
    },
    "availability": {
     "weekday": {

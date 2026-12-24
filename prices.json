@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T07:27:35+09:00",
+ "updatedAt": "2026-12-25T07:27:33+09:00",
  "targetCheckIn": "2026-12-29",
  "targetCheckOut": "2026-12-30",
  "weekendCheckIn": "2026-12-26",
@@ -8,12 +8,12 @@
  "availabilityNote": "stockCount=여기어때 기준 호실 잔여 객실 수(없으면 null), roomAvailable=그 날짜 예약 가능 여부, availableRoomsCount/totalRoomsCount=숙소 전체 객실 중 예약 가능한 수/전체 객실 수(두 날짜 응답의 객실명 합집합), roomAvailable null이면 기준 호실을 못 찾아 판단 불가",
  "stays": {
   "exp-pool-yoonsl": {
-   "base": 270000,
-   "checkedAt": "2026-12-24",
+   "base": 260000,
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 프리미어 B 2026-12-29~2026-12-30 1박",
    "room": "프리미어 B",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/90245",
-   "discountPrice": 215990,
+   "discountPrice": 207620,
    "discountRate": 0.2,
    "compare": {
     "partner": "NOL",
@@ -30,20 +30,20 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
      "availableRoomsCount": 4,
      "matchedRoom": "프리미어 B",
      "matchHow": "exact",
      "stockCount": 2,
      "roomAvailable": true,
-     "base": 270000,
-     "discountPrice": 215990
+     "base": 260000,
+     "discountPrice": 207620
     },
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
      "availableRoomsCount": 2,
      "matchHow": "absent-soldout",
@@ -64,7 +64,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -74,7 +74,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchHow": "unmatched",
@@ -95,7 +95,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 2,
      "matchedRoom": "A동(독채)",
@@ -106,7 +106,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 0,
      "matchHow": "absent-soldout",
@@ -117,7 +117,7 @@
   },
   "exp-pool-leblanc": {
    "base": 99000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · A05(수영장없음) 2026-12-29~2026-12-30 1박",
    "room": "A05 · 수영장 없는 객실",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/85806",
@@ -127,7 +127,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 11,
      "availableRoomsCount": 8,
      "matchedRoom": "A05(수영장없음)",
@@ -139,7 +139,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 11,
      "availableRoomsCount": 10,
      "matchHow": "absent-soldout",
@@ -150,7 +150,7 @@
   },
   "exp-pool-cier": {
    "base": 109000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · [리버뷰/풀빌라] 301호 2026-12-29~2026-12-30 1박",
    "room": "301호 · 리버뷰 풀빌라",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/70129",
@@ -171,7 +171,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 4,
      "matchedRoom": "[리버뷰/풀빌라] 301호",
@@ -184,7 +184,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 3,
      "matchedRoom": "[리버뷰/풀빌라] 301호",
@@ -219,31 +219,28 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 6,
-     "availableRoomsCount": 5,
-     "matchedRoom": "황련 (온돌, 한식조식 포함)",
-     "matchHow": "key",
-     "stockCount": 1,
-     "roomAvailable": true,
-     "base": 135000,
-     "discountPrice": 121500
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 5,
+     "availableRoomsCount": 4,
+     "matchHow": "unmatched",
+     "stockCount": null,
+     "roomAvailable": null
     },
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 6,
-     "availableRoomsCount": 0,
-     "matchHow": "absent-soldout",
-     "stockCount": 0,
-     "roomAvailable": false
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 5,
+     "availableRoomsCount": 1,
+     "matchHow": "unmatched",
+     "stockCount": null,
+     "roomAvailable": null
     }
    }
   },
   "deoki-house": {
    "base": 230000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 덕이 펜션 2026-12-29~2026-12-30 1박",
    "room": "덕이 펜션 · 독채",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/71600",
@@ -253,7 +250,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "덕이 펜션",
@@ -265,7 +262,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "덕이 펜션",
@@ -286,7 +283,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "soldOut": true,
      "stockCount": 0,
@@ -296,7 +293,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "soldOut": true,
      "stockCount": 0,
@@ -317,8 +314,8 @@
    }
   },
   "exp-pool-mile207": {
-   "base": 109000,
-   "checkedAt": "2026-12-24",
+   "base": 99000,
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 2동(조식 무료/애견동반가능) 2026-12-29~2026-12-30 1박",
    "room": "2동 · 반려견 동반 객실",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/90278",
@@ -328,30 +325,32 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 7,
      "availableRoomsCount": 7,
      "matchedRoom": "2동(조식 무료/애견동반가능)",
      "matchHow": "key",
      "stockCount": 1,
      "roomAvailable": true,
-     "base": 109000
+     "base": 99000
     },
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 7,
-     "availableRoomsCount": 2,
-     "matchHow": "absent-soldout",
-     "stockCount": 0,
-     "roomAvailable": false
+     "availableRoomsCount": 3,
+     "matchedRoom": "2동(조식 무료/애견동반가능)",
+     "matchHow": "key",
+     "stockCount": 1,
+     "roomAvailable": true,
+     "base": 169000
     }
    }
   },
   "dodamheon-house": {
    "base": 313600,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 도담헌 2026-12-29~2026-12-30 1박",
    "room": "도담헌 · 한옥 독채",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/73854",
@@ -361,7 +360,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "도담헌",
@@ -373,7 +372,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "도담헌",
@@ -386,7 +385,7 @@
   },
   "honghyeon-main": {
    "base": 270000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 본채 2026-12-29~2026-12-30 1박",
    "room": "본채 · 독채형",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/90390",
@@ -396,7 +395,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 2,
      "matchedRoom": "본채",
@@ -409,7 +408,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 1,
      "matchedRoom": "본채",
@@ -423,7 +422,7 @@
   },
   "exp-pool-amoris": {
    "base": 280000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 3st 2026-12-29~2026-12-30 1박",
    "room": "3st · 복층 독채",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/78456",
@@ -444,7 +443,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 3,
      "matchedRoom": "3st",
@@ -456,7 +455,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 2,
      "matchedRoom": "3st",
@@ -479,7 +478,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 1,
      "matchedRoom": "청운",
@@ -490,7 +489,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 0,
      "matchedRoom": "청운",
@@ -502,7 +501,7 @@
   },
   "taean-2n3d": {
    "base": 180000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 독채(투룸,노래방,대형욕조) 2026-12-29~2026-12-30 1박",
    "room": "독채 · 투룸·대형 욕조",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/83818",
@@ -512,7 +511,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "독채(투룸,노래방,대형욕조)",
@@ -524,7 +523,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -535,7 +534,7 @@
   },
   "exp-pool-dao": {
    "base": 229000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 쏠비치 2026-12-29~2026-12-30 1박",
    "room": "쏠비치 · 독채 실내풀",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/81937",
@@ -556,7 +555,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "쏠비치",
@@ -568,7 +567,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -579,7 +578,7 @@
   },
   "pungryuheon-house": {
    "base": 285300,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 풍류헌 독채 2026-12-29~2026-12-30 1박",
    "room": "풍류헌 독채",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/82666",
@@ -600,7 +599,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "풍류헌 독채",
@@ -613,7 +612,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -634,7 +633,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -644,7 +643,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -665,7 +664,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 6,
      "availableRoomsCount": 4,
      "matchHow": "alias-miss(401(와이드오션뷰,개별수영장))",
@@ -675,7 +674,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 6,
      "availableRoomsCount": 0,
      "matchHow": "alias-miss(401(와이드오션뷰,개별수영장))",
@@ -686,7 +685,7 @@
   },
   "sosojeong-house": {
    "base": 156800,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 독채 2026-12-29~2026-12-30 1박",
    "room": "소소정 독채",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/75719",
@@ -707,7 +706,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "독채",
@@ -719,7 +718,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -730,7 +729,7 @@
   },
   "mulmeong-house": {
    "base": 199000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · [독채/루프탑] 물멍물멍 2026-12-29~2026-12-30 1박",
    "room": "독채 · 루프탑",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/87839",
@@ -751,7 +750,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "[독채/루프탑] 물멍물멍",
@@ -763,7 +762,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -784,7 +783,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 8,
      "availableRoomsCount": 6,
      "matchHow": "unmatched",
@@ -794,7 +793,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 8,
      "availableRoomsCount": 2,
      "matchHow": "unmatched",
@@ -805,7 +804,7 @@
   },
   "coco-summer": {
    "base": 90000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 여름 2026-12-29~2026-12-30 1박",
    "room": "여름 · 2인 객실",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/86937",
@@ -815,7 +814,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 2,
      "matchedRoom": "여름",
@@ -828,21 +827,21 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 2,
      "matchedRoom": "여름",
      "matchHow": "key",
      "stockCount": 1,
      "roomAvailable": true,
-     "base": 130000,
-     "discountPrice": 123500
+     "base": 110000,
+     "discountPrice": 104500
     }
    }
   },
   "onthehill-pine": {
    "base": 213500,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 파인뷰 (독채/불멍/벽난로/노래방) 2026-12-29~2026-12-30 1박",
    "room": "파인뷰 · 독채·벽난로",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/84689",
@@ -852,7 +851,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 2,
      "matchedRoom": "파인뷰 (독채/불멍/벽난로/노래방)",
@@ -864,7 +863,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "soldOut": true,
      "stockCount": 0,
@@ -885,7 +884,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 0,
      "matchedRoom": "담채",
@@ -896,7 +895,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 0,
      "matchHow": "absent-soldout",
@@ -907,7 +906,7 @@
   },
   "sumiyeonga-house": {
    "base": 370000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 수미연가 한옥스테이 2026-12-29~2026-12-30 1박",
    "room": "수미연가 한옥스테이",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/80359",
@@ -917,7 +916,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "수미연가 한옥스테이",
@@ -929,7 +928,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -940,7 +939,7 @@
   },
   "gangneung115": {
    "base": 499000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 115풀빌라 2026-12-29~2026-12-30 1박",
    "room": "독채 · 실내 온수풀",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/86119",
@@ -961,7 +960,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "115풀빌라",
@@ -973,7 +972,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -984,7 +983,7 @@
   },
   "hwarim-seonhwa": {
    "base": 120000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 선화　 2026-12-29~2026-12-30 1박",
    "room": "선화 · 2인 한옥 객실",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/88328",
@@ -1005,7 +1004,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 8,
      "availableRoomsCount": 7,
      "matchedRoom": "선화　",
@@ -1017,7 +1016,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 8,
      "availableRoomsCount": 5,
      "matchedRoom": "선화　",
@@ -1051,7 +1050,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 8,
      "availableRoomsCount": 7,
      "matchedRoom": "[오션뷰/히노끼스위트] 107호",
@@ -1062,7 +1061,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 8,
      "availableRoomsCount": 0,
      "matchedRoom": "[오션뷰/히노끼스위트] 107호",
@@ -1074,7 +1073,7 @@
   },
   "nani-house": {
    "base": 230000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 나니 2026-12-29~2026-12-30 1박",
    "room": "나니 · 독채",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/73521",
@@ -1084,7 +1083,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 2,
      "matchedRoom": "나니",
@@ -1096,9 +1095,9 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
-     "availableRoomsCount": 1,
+     "availableRoomsCount": 2,
      "matchedRoom": "나니",
      "matchHow": "key",
      "stockCount": 1,
@@ -1109,7 +1108,7 @@
   },
   "casa-e": {
    "base": 200000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · E동_독채 2026-12-29~2026-12-30 1박",
    "room": "E동 독채",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/85802",
@@ -1119,7 +1118,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 3,
      "matchedRoom": "E동_독채",
@@ -1131,7 +1130,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 2,
      "matchedRoom": "E동_독채",
@@ -1143,7 +1142,7 @@
   },
   "museum-valley-b": {
    "base": 125000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · [공방 패키지] Valley B 2인 Room Only 2026-12-29~2026-12-30 1박",
    "room": "Valley B · 2인 객실",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/62275",
@@ -1153,7 +1152,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 9,
      "availableRoomsCount": 9,
      "matchedRoom": "[공방 패키지] Valley B 2인 Room Only",
@@ -1165,21 +1164,19 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 9,
-     "availableRoomsCount": 5,
-     "matchedRoom": "[공방 패키지] Valley B 2인 Room Only",
-     "matchHow": "contains-key",
-     "stockCount": 1,
-     "roomAvailable": true,
-     "base": 258000
+     "availableRoomsCount": 4,
+     "matchHow": "absent-soldout",
+     "stockCount": 0,
+     "roomAvailable": false
     }
    }
   },
   "maison-203": {
-   "base": 55790,
-   "checkedAt": "2026-12-19",
-   "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 203호(더블룸) 2026-12-22~2026-12-23 1박",
+   "base": 60000,
+   "checkedAt": "2026-12-25",
+   "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 203호(더블룸) 2026-12-29~2026-12-30 1박",
    "room": "203호 · 더블룸",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/64152",
    "discountPrice": null,
@@ -1188,38 +1185,40 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 4,
-     "availableRoomsCount": 4,
-     "matchHow": "unmatched",
-     "stockCount": null,
-     "roomAvailable": null
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 5,
+     "availableRoomsCount": 5,
+     "matchedRoom": "203호(더블룸)",
+     "matchHow": "compact-nobracket",
+     "stockCount": 1,
+     "roomAvailable": true,
+     "base": 60000
     },
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 4,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 5,
      "availableRoomsCount": 1,
-     "matchHow": "unmatched",
-     "stockCount": null,
-     "roomAvailable": null
+     "matchHow": "absent-soldout",
+     "stockCount": 0,
+     "roomAvailable": false
     }
    }
   },
   "tbay-b101": {
    "base": 199000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · B101 2026-12-29~2026-12-30 1박",
    "room": "B101 · 개별 미니풀",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/68454",
-   "discountPrice": 179100,
-   "discountRate": 0.1,
+   "discountPrice": 111042,
+   "discountRate": 0.44,
    "availability": {
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 10,
      "availableRoomsCount": 10,
      "matchedRoom": "B101",
@@ -1227,12 +1226,12 @@
      "stockCount": 1,
      "roomAvailable": true,
      "base": 199000,
-     "discountPrice": 179100
+     "discountPrice": 111042
     },
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 10,
      "availableRoomsCount": 3,
      "matchHow": "absent-soldout",
@@ -1243,7 +1242,7 @@
   },
   "moonlight-sun": {
    "base": 120000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 햇빛방 2026-12-29~2026-12-30 1박",
    "room": "햇빛방 · 취사 불가",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/61539",
@@ -1253,7 +1252,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 3,
      "matchedRoom": "햇빛방",
@@ -1265,7 +1264,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 0,
      "matchHow": "absent-soldout",
@@ -1276,7 +1275,7 @@
   },
   "hlow-front-deluxe": {
    "base": 390000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 401 프론트 오션 디럭스 2026-12-29~2026-12-30 1박",
    "room": "401 프론트 오션 디럭스",
    "sourceUrl": "https://www.stayfolio.com/findstay/hlow-busan",
@@ -1298,7 +1297,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 7,
      "availableRoomsCount": 7,
      "matchedRoom": "401 프론트 오션 디럭스",
@@ -1311,9 +1310,9 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 7,
-     "availableRoomsCount": 1,
+     "availableRoomsCount": 0,
      "matchedRoom": "401 프론트 오션 디럭스",
      "matchHow": "exact",
      "stockCount": 0,
@@ -1333,7 +1332,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 1,
      "matchHow": "absent-soldout",
@@ -1343,7 +1342,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 1,
      "matchedRoom": "풀빌라(2F)",
@@ -1357,7 +1356,7 @@
   },
   "gureung-yeonga": {
    "base": 425600,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 구릉연가 2026-12-29~2026-12-30 1박",
    "room": "한옥 독채",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/70848",
@@ -1378,7 +1377,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "구릉연가",
@@ -1390,7 +1389,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -1423,22 +1422,22 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 6,
-     "availableRoomsCount": 3,
-     "matchedRoom": "레이드백 스몰 [룸온리]",
+     "availableRoomsCount": 4,
+     "matchedRoom": "레이드백 스몰 [라스트미닛]",
      "matchHow": "loose",
      "stockCount": 4,
      "roomAvailable": true,
-     "base": 229000
+     "base": 195000
     },
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 6,
      "availableRoomsCount": 2,
-     "matchedRoom": "레이드백 스몰 [룸온리]",
+     "matchedRoom": "레이드백 스몰 [라스트미닛]",
      "matchHow": "loose-closed",
      "stockCount": 0,
      "roomAvailable": false
@@ -1447,7 +1446,7 @@
   },
   "interview-standard202": {
    "base": 180000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 스탠다드 202 2026-12-29~2026-12-30 1박",
    "room": "스탠다드 202",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/83376",
@@ -1468,7 +1467,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 2,
      "matchedRoom": "스탠다드 202",
@@ -1481,7 +1480,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 1,
      "matchedRoom": "스탠다드 202",
@@ -1505,7 +1504,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 0,
      "matchedRoom": "빌라A(독채/풀빌라)",
@@ -1516,7 +1515,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 0,
      "matchedRoom": "빌라A(독채/풀빌라)",
@@ -1549,23 +1548,20 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 7,
-     "availableRoomsCount": 4,
-     "matchedRoom": "정 4품",
-     "matchHow": "key",
-     "stockCount": 3,
-     "roomAvailable": true,
-     "base": 128000,
-     "discountPrice": 115200
+     "availableRoomsCount": 3,
+     "matchHow": "absent-soldout",
+     "stockCount": 0,
+     "roomAvailable": false
     },
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 7,
      "availableRoomsCount": 0,
-     "matchedRoom": "정 4품",
+     "matchedRoom": "정 4품 [룸온리]",
      "matchHow": "key",
      "stockCount": 0,
      "roomAvailable": false
@@ -1584,9 +1580,9 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
-     "availableRoomsCount": 3,
+     "availableRoomsCount": 2,
      "matchHow": "unmatched",
      "stockCount": null,
      "roomAvailable": null
@@ -1594,7 +1590,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 0,
      "matchHow": "unmatched",
@@ -1613,7 +1609,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": null,
      "soldOut": true,
      "stockCount": 0,
@@ -1623,7 +1619,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": null,
      "soldOut": true,
      "stockCount": 0,
@@ -1644,7 +1640,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -1654,7 +1650,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -1675,7 +1671,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "soldOut": true,
      "stockCount": 0,
@@ -1685,7 +1681,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 0,
      "matchedRoom": "쿼터방(전용화장실)",
@@ -1707,7 +1703,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -1717,7 +1713,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -1728,7 +1724,7 @@
   },
   "seoul-simsanjae": {
    "base": 380000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 한옥 독채 2026-12-29~2026-12-30 1박",
    "room": "한옥 독채",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/88801",
@@ -1749,7 +1745,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "한옥 독채",
@@ -1761,7 +1757,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -1772,7 +1768,7 @@
   },
   "busan-hwayangyeonhwa": {
    "base": 250000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · A동 2026-12-29~2026-12-30 1박",
    "room": "A동",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/85376",
@@ -1793,7 +1789,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "A동",
@@ -1805,7 +1801,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -1815,12 +1811,12 @@
    }
   },
   "busan-solstay": {
-   "base": 300000,
-   "checkedAt": "2026-12-24",
+   "base": 320000,
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 301 Private Pool 2026-12-29~2026-12-30 1박",
    "room": "301 Private Pool",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/74581",
-   "discountPrice": 270000,
+   "discountPrice": 288000,
    "discountRate": 0.1,
    "compare": {
     "partner": "NOL",
@@ -1838,28 +1834,28 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 7,
      "availableRoomsCount": 7,
      "matchedRoom": "301 Private Pool",
      "matchHow": "exact",
      "stockCount": 1,
      "roomAvailable": true,
-     "base": 300000,
-     "discountPrice": 270000
+     "base": 320000,
+     "discountPrice": 288000
     },
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 7,
-     "availableRoomsCount": 4,
+     "availableRoomsCount": 2,
      "matchedRoom": "301 Private Pool",
      "matchHow": "exact",
      "stockCount": 1,
      "roomAvailable": true,
-     "base": 400000,
-     "discountPrice": 360000
+     "base": 430000,
+     "discountPrice": 387000
     }
    }
   },
@@ -1875,9 +1871,9 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
-     "availableRoomsCount": 2,
+     "availableRoomsCount": 1,
      "matchHow": "unmatched",
      "stockCount": null,
      "roomAvailable": null
@@ -1885,9 +1881,9 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
-     "availableRoomsCount": 2,
+     "availableRoomsCount": 3,
      "matchHow": "unmatched",
      "stockCount": null,
      "roomAvailable": null
@@ -1896,7 +1892,7 @@
   },
   "incheon-bohena": {
    "base": 400000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · POOLVILLA 301(객실 내 수영장 / 4계절온수풀 무료) 2026-12-29~2026-12-30 1박",
    "room": "POOLVILLA 301",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/72775",
@@ -1917,7 +1913,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 9,
      "availableRoomsCount": 9,
      "matchedRoom": "POOLVILLA 301(객실 내 수영장 / 4계절온수풀 무료)",
@@ -1930,7 +1926,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 9,
      "availableRoomsCount": 0,
      "matchedRoom": "POOLVILLA 301(객실 내 수영장 / 4계절온수풀 무료)",
@@ -1952,7 +1948,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 0,
      "matchHow": "unmatched",
@@ -1962,7 +1958,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 0,
      "matchHow": "unmatched",
@@ -1983,7 +1979,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 0,
      "matchedRoom": "독채",
@@ -1994,7 +1990,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -2005,12 +2001,12 @@
   },
   "ulsan-haveon": {
    "base": 169000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · A101호 2026-12-29~2026-12-30 1박",
    "room": "A101호",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/75842",
-   "discountPrice": null,
-   "discountRate": null,
+   "discountPrice": 158860,
+   "discountRate": 0.06,
    "compare": {
     "partner": "NOL",
     "partnerFull": "NOL(야놀자)",
@@ -2026,21 +2022,22 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 7,
      "availableRoomsCount": 7,
      "matchedRoom": "A101호",
      "matchHow": "exact",
      "stockCount": 1,
      "roomAvailable": true,
-     "base": 169000
+     "base": 169000,
+     "discountPrice": 158860
     },
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 7,
-     "availableRoomsCount": 2,
+     "availableRoomsCount": 1,
      "matchHow": "absent-soldout",
      "stockCount": 0,
      "roomAvailable": false
@@ -2049,7 +2046,7 @@
   },
   "ulsan-cape": {
    "base": 499000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 독채 2026-12-29~2026-12-30 1박",
    "room": "독채",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/87925",
@@ -2059,7 +2056,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "독채",
@@ -2071,7 +2068,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -2082,7 +2079,7 @@
   },
   "daegu-hanok-aneuk": {
    "base": 240000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 소나무 2026-12-29~2026-12-30 1박",
    "room": "소나무",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/92939",
@@ -2092,7 +2089,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 2,
      "matchedRoom": "소나무",
@@ -2104,7 +2101,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "soldOut": true,
      "stockCount": 0,
@@ -2115,7 +2112,7 @@
   },
   "jeju-samui": {
    "base": 210000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · D타입 2026-12-29~2026-12-30 1박",
    "room": "D타입",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/71123",
@@ -2125,7 +2122,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 1,
      "matchedRoom": "D타입",
@@ -2138,7 +2135,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 0,
      "matchedRoom": "D타입",
@@ -2160,7 +2157,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 0,
      "matchedRoom": "A Type",
@@ -2171,7 +2168,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 0,
      "matchedRoom": "A Type",
@@ -2193,7 +2190,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 2,
      "matchedRoom": "C타입",
@@ -2204,7 +2201,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 0,
      "matchedRoom": "C타입",
@@ -2226,7 +2223,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 6,
      "availableRoomsCount": 0,
      "matchedRoom": "시그니쳐 클리프1",
@@ -2237,7 +2234,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 6,
      "availableRoomsCount": 0,
      "matchedRoom": "시그니쳐 클리프1",
@@ -2259,7 +2256,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 0,
      "matchedRoom": "곱은채",
@@ -2270,7 +2267,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -2302,7 +2299,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 13,
      "availableRoomsCount": 5,
      "matchHow": "unmatched",
@@ -2312,9 +2309,9 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 13,
-     "availableRoomsCount": 3,
+     "availableRoomsCount": 2,
      "matchHow": "unmatched",
      "stockCount": null,
      "roomAvailable": null
@@ -2333,7 +2330,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 8,
      "availableRoomsCount": 5,
      "matchHow": "absent-soldout",
@@ -2343,7 +2340,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 8,
      "availableRoomsCount": 0,
      "matchedRoom": "304",
@@ -2355,7 +2352,7 @@
   },
   "goseong-staydining-san": {
    "base": 390000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · The 소소(关关)한 Room3 2026-12-29~2026-12-30 1박",
    "room": "The 소소한 Room3",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/74900",
@@ -2365,7 +2362,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 3,
      "matchedRoom": "The 소소(关关)한 Room3",
@@ -2378,7 +2375,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 1,
      "matchHow": "absent-soldout",
@@ -2388,13 +2385,13 @@
    }
   },
   "goseong-cottemaison": {
-   "base": 299000,
-   "checkedAt": "2026-12-24",
+   "base": 329000,
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 꼬뜨베 202 2026-12-29~2026-12-30 1박",
    "room": "꼬뜨베 202",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/91623",
-   "discountPrice": null,
-   "discountRate": null,
+   "discountPrice": 309260,
+   "discountRate": 0.06,
    "compare": {
     "partner": "NOL",
     "partnerFull": "NOL(야놀자)",
@@ -2410,20 +2407,21 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 4,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 5,
      "availableRoomsCount": 4,
      "matchedRoom": "꼬뜨베 202",
      "matchHow": "exact",
      "stockCount": 1,
      "roomAvailable": true,
-     "base": 299000
+     "base": 329000,
+     "discountPrice": 309260
     },
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 4,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 5,
      "availableRoomsCount": 1,
      "matchedRoom": "꼬뜨베 202",
      "matchHow": "exact",
@@ -2434,8 +2432,8 @@
   },
   "geoje-zakynthos": {
    "base": 100000,
-   "checkedAt": "2026-12-19",
-   "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · A202(바다전망) 2026-12-22~2026-12-23 1박",
+   "checkedAt": "2026-12-25",
+   "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · A202(바다전망) 2026-12-29~2026-12-30 1박",
    "room": "A202 · 바다전망",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/84777",
    "discountPrice": 89140,
@@ -2444,18 +2442,20 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 9,
-     "availableRoomsCount": 4,
+     "availableRoomsCount": 5,
      "matchedRoom": "A202(바다전망)",
      "matchHow": "compact-nobracket",
-     "stockCount": 0,
-     "roomAvailable": false
+     "stockCount": 1,
+     "roomAvailable": true,
+     "base": 100000,
+     "discountPrice": 89140
     },
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 9,
      "availableRoomsCount": 1,
      "matchedRoom": "A202(바다전망)",
@@ -2467,7 +2467,7 @@
   },
   "geoje-lucello": {
    "base": 250000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · SUITE_A 201 2026-12-29~2026-12-30 1박",
    "room": "SUITE_A 201",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/58116",
@@ -2477,7 +2477,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 11,
      "availableRoomsCount": 11,
      "matchedRoom": "SUITE_A 201",
@@ -2490,7 +2490,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 11,
      "availableRoomsCount": 2,
      "matchedRoom": "SUITE_A 201",
@@ -2502,7 +2502,7 @@
   },
   "geoje-starmarine": {
    "base": 119000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 101호 (온수수영장 사계절 운영/ 스파/ 개별불멍) 2026-12-29~2026-12-30 1박",
    "room": "101",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/75927",
@@ -2523,7 +2523,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 6,
      "availableRoomsCount": 6,
      "matchedRoom": "101호 (온수수영장 사계절 운영/ 스파/ 개별불멍)",
@@ -2536,7 +2536,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 6,
      "availableRoomsCount": 4,
      "matchedRoom": "101호 (온수수영장 사계절 운영/ 스파/ 개별불멍)",
@@ -2550,7 +2550,7 @@
   },
   "tongyeong-badauigibun": {
    "base": 219000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 2층 202호 호수온 스위트룸 (25평형) 2026-12-29~2026-12-30 1박",
    "room": "202호 호수온 스위트룸",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/72407",
@@ -2560,7 +2560,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 3,
      "matchedRoom": "2층 202호 호수온 스위트룸 (25평형)",
@@ -2572,7 +2572,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 3,
      "matchedRoom": "2층 202호 호수온 스위트룸 (25평형)",
@@ -2585,7 +2585,7 @@
   },
   "tongyeong-elpis36": {
    "base": 139000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 204(오션뷰,풀빌라) 2026-12-29~2026-12-30 1박",
    "room": "204 · 오션뷰 풀빌라",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/69283",
@@ -2606,7 +2606,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 6,
      "availableRoomsCount": 6,
      "matchedRoom": "204(오션뷰,풀빌라)",
@@ -2618,9 +2618,9 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 6,
-     "availableRoomsCount": 1,
+     "availableRoomsCount": 0,
      "matchedRoom": "204(오션뷰,풀빌라)",
      "matchHow": "key",
      "stockCount": 0,
@@ -2630,7 +2630,7 @@
   },
   "andong-seorindang": {
    "base": 150000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 서린당 독채 2026-12-29~2026-12-30 1박",
    "room": "서린당 독채",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/73659",
@@ -2640,7 +2640,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "서린당 독채",
@@ -2652,7 +2652,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 0,
      "matchedRoom": "서린당 독채",
@@ -2664,7 +2664,7 @@
   },
   "andong-soyeonjeong": {
    "base": 313600,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 소연정 2026-12-29~2026-12-30 1박",
    "room": "소연정",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/73242",
@@ -2674,7 +2674,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "소연정",
@@ -2686,7 +2686,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -2697,7 +2697,7 @@
   },
   "hadong-sosohwagae": {
    "base": 170000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · Stay5 2026-12-29~2026-12-30 1박",
    "room": "Stay5",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/85468",
@@ -2707,7 +2707,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
      "availableRoomsCount": 5,
      "matchedRoom": "Stay5",
@@ -2719,7 +2719,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
      "availableRoomsCount": 0,
      "matchHow": "absent-soldout",
@@ -2740,24 +2740,22 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 6,
-     "availableRoomsCount": 6,
-     "matchedRoom": "달빛둘 2F",
-     "matchHow": "exact",
-     "stockCount": 1,
-     "roomAvailable": true,
-     "base": 100000
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 5,
+     "availableRoomsCount": 5,
+     "matchHow": "unmatched",
+     "stockCount": null,
+     "roomAvailable": null
     },
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 6,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 5,
      "availableRoomsCount": 0,
-     "matchHow": "absent-soldout",
-     "stockCount": 0,
-     "roomAvailable": false
+     "matchHow": "unmatched",
+     "stockCount": null,
+     "roomAvailable": null
     }
    }
   },
@@ -2773,7 +2771,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -2783,7 +2781,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -2794,7 +2792,7 @@
   },
   "danyang-gauri": {
    "base": 190400,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 프라이빗룸 2026-12-29~2026-12-30 1박",
    "room": "프라이빗룸",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/71656",
@@ -2804,7 +2802,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "프라이빗룸",
@@ -2816,7 +2814,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 0,
      "matchedRoom": "프라이빗룸",
@@ -2828,7 +2826,7 @@
   },
   "pyeongchang-underhill": {
    "base": 120000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 101호 2026-12-29~2026-12-30 1박",
    "room": "101호",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/86366",
@@ -2838,7 +2836,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 4,
      "matchedRoom": "101호",
@@ -2850,7 +2848,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 0,
      "matchedRoom": "101호",
@@ -2862,7 +2860,7 @@
   },
   "jeongseon-toumaru": {
    "base": 140000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 사랑처럼 2026-12-29~2026-12-30 1박",
    "room": "사랑처럼",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/71679",
@@ -2872,7 +2870,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 4,
      "matchedRoom": "사랑처럼",
@@ -2884,7 +2882,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 1,
      "matchHow": "absent-soldout",
@@ -2895,7 +2893,7 @@
   },
   "hongcheon-barnshill": {
    "base": 370000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 7BARN (20평형, 비애견) 2026-12-29~2026-12-30 1박",
    "room": "7BARN (20평형, 비애견)",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/83296",
@@ -2905,7 +2903,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 12,
      "availableRoomsCount": 10,
      "matchedRoom": "7BARN (20평형, 비애견)",
@@ -2917,14 +2915,13 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 12,
-     "availableRoomsCount": 3,
+     "availableRoomsCount": 1,
      "matchedRoom": "7BARN (20평형, 비애견)",
      "matchHow": "exact",
-     "stockCount": 1,
-     "roomAvailable": true,
-     "base": 480000
+     "stockCount": 0,
+     "roomAvailable": false
     }
    }
   },
@@ -2940,7 +2937,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 7,
      "soldOut": true,
      "stockCount": 0,
@@ -2950,7 +2947,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 7,
      "soldOut": true,
      "stockCount": 0,
@@ -2961,7 +2958,7 @@
   },
   "mungyeong-polaris": {
    "base": 100000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 작은곰 2026-12-29~2026-12-30 1박",
    "room": "작은곰",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/71755",
@@ -2971,7 +2968,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 4,
      "matchedRoom": "작은곰",
@@ -2983,9 +2980,9 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
-     "availableRoomsCount": 4,
+     "availableRoomsCount": 3,
      "matchedRoom": "작은곰",
      "matchHow": "exact",
      "stockCount": 1,
@@ -2995,31 +2992,31 @@
    }
   },
   "yeongdeok-searest": {
-   "base": 150000,
-   "checkedAt": "2026-12-24",
+   "base": 139000,
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · A301(오션뷰,실외풀,실외스파) 2026-12-29~2026-12-30 1박",
    "room": "A301(오션뷰,실외풀,실외스파)",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/88751",
-   "discountPrice": 140000,
-   "discountRate": 0.06,
+   "discountPrice": 129000,
+   "discountRate": 0.07,
    "availability": {
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 2,
      "matchedRoom": "A301(오션뷰,실외풀,실외스파)",
      "matchHow": "exact",
      "stockCount": 1,
      "roomAvailable": true,
-     "base": 150000,
-     "discountPrice": 140000
+     "base": 139000,
+     "discountPrice": 129000
     },
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 0,
      "matchHow": "absent-soldout",
@@ -3040,7 +3037,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -3050,7 +3047,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -3071,7 +3068,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -3081,7 +3078,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -3092,7 +3089,7 @@
   },
   "taean-thehillstay": {
    "base": 290000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 더힐 독채 풀빌라 2026-12-29~2026-12-30 1박",
    "room": "더힐 독채 풀빌라",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/83945",
@@ -3113,7 +3110,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "더힐 독채 풀빌라",
@@ -3126,7 +3123,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -3137,7 +3134,7 @@
   },
   "damyang-glise977": {
    "base": 149200,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 304호(30B) 2026-12-29~2026-12-30 1박",
    "room": "304호(30B)",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/87191",
@@ -3147,7 +3144,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 10,
      "availableRoomsCount": 8,
      "matchedRoom": "304호(30B)",
@@ -3159,7 +3156,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 10,
      "availableRoomsCount": 5,
      "matchHow": "absent-soldout",
@@ -3170,7 +3167,7 @@
   },
   "yangpyeong-console": {
    "base": 400000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 콘솔양평 2026-12-29~2026-12-30 1박",
    "room": "콘솔양평",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/73971",
@@ -3180,7 +3177,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "콘솔양평",
@@ -3192,7 +3189,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "콘솔양평",
@@ -3205,7 +3202,7 @@
   },
   "ganghwa-haimari": {
    "base": 250000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · A동(프라이빗 독채) 2026-12-29~2026-12-30 1박",
    "room": "A동(프라이빗 독채)",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/90538",
@@ -3226,7 +3223,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 3,
      "matchedRoom": "A동(프라이빗 독채)",
@@ -3239,7 +3236,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 0,
      "matchedRoom": "A동(프라이빗 독채)",
@@ -3261,8 +3258,8 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 6,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 5,
      "availableRoomsCount": 3,
      "matchHow": "unmatched",
      "stockCount": null,
@@ -3271,9 +3268,9 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 6,
-     "availableRoomsCount": 1,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 5,
+     "availableRoomsCount": 0,
      "matchHow": "unmatched",
      "stockCount": null,
      "roomAvailable": null
@@ -3282,30 +3279,31 @@
   },
   "uljin-beatrice": {
    "base": 250000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 풀빌라101호 2026-12-29~2026-12-30 1박",
    "room": "풀빌라101호",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/85838",
-   "discountPrice": null,
-   "discountRate": null,
+   "discountPrice": 235000,
+   "discountRate": 0.06,
    "availability": {
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 6,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 7,
      "availableRoomsCount": 4,
      "matchedRoom": "풀빌라101호",
      "matchHow": "exact",
      "stockCount": 1,
      "roomAvailable": true,
-     "base": 250000
+     "base": 250000,
+     "discountPrice": 235000
     },
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 6,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 7,
      "availableRoomsCount": 1,
      "matchHow": "absent-soldout",
      "stockCount": 0,
@@ -3315,7 +3313,7 @@
   },
   "jeju-sinseong-boutique": {
    "base": 110000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · [부티크] 트윈룸 2026-12-29~2026-12-30 1박",
    "room": "[부티크] 트윈룸",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/74933",
@@ -3325,7 +3323,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 3,
      "matchedRoom": "[부티크] 트윈룸",
@@ -3338,7 +3336,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 2,
      "matchedRoom": "[부티크] 트윈룸",
@@ -3362,7 +3360,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 0,
      "matchedRoom": "돌집",
@@ -3373,7 +3371,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -3394,7 +3392,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "soldOut": true,
      "stockCount": 0,
@@ -3404,12 +3402,12 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 2,
      "matchedRoom": "랜덤(Room Only)",
      "matchHow": "exact",
-     "stockCount": 2,
+     "stockCount": 1,
      "roomAvailable": true,
      "base": 238000,
      "discountPrice": 211340
@@ -3418,7 +3416,7 @@
   },
   "namhae-graenamhae": {
    "base": 170000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 그래 1호 2026-12-29~2026-12-30 1박",
    "room": "그래 1호",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/86012",
@@ -3428,9 +3426,9 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
-     "availableRoomsCount": 2,
+     "availableRoomsCount": 1,
      "matchedRoom": "그래 1호",
      "matchHow": "exact",
      "stockCount": 1,
@@ -3441,7 +3439,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 1,
      "matchedRoom": "그래 1호",
@@ -3453,7 +3451,7 @@
   },
   "gangneung-kkarong": {
    "base": 179200,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 까롱별장 2026-12-29~2026-12-30 1박",
    "room": "까롱별장",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/72419",
@@ -3463,7 +3461,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "까롱별장",
@@ -3475,7 +3473,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "까롱별장",
@@ -3488,7 +3486,7 @@
   },
   "gangneung-stayiple": {
    "base": 230000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 희(기쁨:喜) 2026-12-29~2026-12-30 1박",
    "room": "희(기쁨:喜)",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/90759",
@@ -3509,7 +3507,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 3,
      "matchedRoom": "희(기쁨:喜)",
@@ -3522,7 +3520,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 0,
      "matchHow": "absent-soldout",
@@ -3533,7 +3531,7 @@
   },
   "gyeongju-jasmine": {
    "base": 179200,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 자스민 채 2026-12-29~2026-12-30 1박",
    "room": "자스민 채",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/73216",
@@ -3543,7 +3541,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "자스민 채",
@@ -3555,7 +3553,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 0,
      "matchedRoom": "자스민 채",
@@ -3577,7 +3575,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 1,
      "matchHow": "unmatched",
@@ -3587,7 +3585,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 2,
      "matchHow": "unmatched",
@@ -3608,7 +3606,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 2,
      "matchHow": "absent-soldout",
@@ -3618,7 +3616,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 0,
      "matchedRoom": "A1",
@@ -3630,7 +3628,7 @@
   },
   "sokcho-aoi": {
    "base": 60000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 스탠다드 트윈 2026-12-29~2026-12-30 1박",
    "room": "스탠다드 트윈",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/90297",
@@ -3640,7 +3638,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 3,
      "matchedRoom": "스탠다드 트윈",
@@ -3653,7 +3651,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 3,
      "matchedRoom": "스탠다드 트윈",
@@ -3667,7 +3665,7 @@
   },
   "busan-songjeong-mansion": {
    "base": 200000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · stay1스파욕조&오션뷰&전객실 빔프로젝터 2026-12-29~2026-12-30 1박",
    "room": "stay1 스파욕조·오션뷰·빔프로젝터",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/89178",
@@ -3688,7 +3686,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 1,
      "matchedRoom": "stay1스파욕조&오션뷰&전객실 빔프로젝터",
@@ -3701,7 +3699,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 0,
      "matchHow": "absent-soldout",
@@ -3712,12 +3710,12 @@
   },
   "gangneung-stay195": {
    "base": 180000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 스테이C1 2026-12-29~2026-12-30 1박",
    "room": "스테이C1",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/70245",
-   "discountPrice": null,
-   "discountRate": null,
+   "discountPrice": 169200,
+   "discountRate": 0.06,
    "compare": {
     "partner": "NOL",
     "partnerFull": "NOL(야놀자)",
@@ -3733,19 +3731,20 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 6,
      "availableRoomsCount": 5,
      "matchedRoom": "스테이C1",
      "matchHow": "exact",
      "stockCount": 1,
      "roomAvailable": true,
-     "base": 180000
+     "base": 180000,
+     "discountPrice": 169200
     },
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 6,
      "availableRoomsCount": 1,
      "matchedRoom": "스테이C1",
@@ -3767,7 +3766,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 2,
      "matchHow": "unmatched",
@@ -3777,7 +3776,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 0,
      "matchHow": "unmatched",
@@ -3798,7 +3797,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 1,
      "matchHow": "absent-soldout",
@@ -3808,7 +3807,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 2,
      "matchedRoom": "바깥채(독채)",
@@ -3821,7 +3820,7 @@
   },
   "haeundae-lumede": {
    "base": 230000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 701호 히노끼 2026-12-29~2026-12-30 1박",
    "room": "701호 히노끼",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/84439",
@@ -3842,7 +3841,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 8,
      "availableRoomsCount": 6,
      "matchedRoom": "701호 히노끼",
@@ -3855,7 +3854,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 8,
      "availableRoomsCount": 6,
      "matchedRoom": "701호 히노끼",
@@ -3869,7 +3868,7 @@
   },
   "busan-villade-himmel": {
    "base": 189000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 히멜 401호 2026-12-29~2026-12-30 1박",
    "room": "히멜 401호",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/77021",
@@ -3890,7 +3889,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 12,
      "availableRoomsCount": 9,
      "matchedRoom": "히멜 401호",
@@ -3902,9 +3901,9 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 12,
-     "availableRoomsCount": 7,
+     "availableRoomsCount": 5,
      "matchedRoom": "히멜 401호",
      "matchHow": "exact",
      "stockCount": 0,
@@ -3924,7 +3923,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 3,
      "matchHow": "unmatched",
@@ -3934,7 +3933,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "soldOut": true,
      "stockCount": 0,
@@ -3955,7 +3954,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchHow": "unmatched",
@@ -3965,7 +3964,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -3976,7 +3975,7 @@
   },
   "busan-illowa-stay": {
    "base": 90000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 206 2026-12-29~2026-12-30 1박",
    "room": "206",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/63605",
@@ -3986,7 +3985,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
      "availableRoomsCount": 3,
      "matchedRoom": "206",
@@ -3998,7 +3997,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
      "availableRoomsCount": 1,
      "matchHow": "absent-soldout",
@@ -4009,7 +4008,7 @@
   },
   "gwangalli-winsum-house": {
    "base": 224000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 윈썸하우스 2026-12-29~2026-12-30 1박",
    "room": "윈썸하우스",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/74499",
@@ -4019,7 +4018,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "윈썸하우스",
@@ -4031,7 +4030,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "윈썸하우스",
@@ -4044,7 +4043,7 @@
   },
   "busan-borisu": {
    "base": 300000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 보리수 윤슬 2026-12-29~2026-12-30 1박",
    "room": "보리수 윤슬",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/86857",
@@ -4065,7 +4064,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 2,
      "matchedRoom": "보리수 윤슬",
@@ -4077,7 +4076,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "soldOut": true,
      "stockCount": 0,
@@ -4088,7 +4087,7 @@
   },
   "busan-maison-in": {
    "base": 95000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 보떼 2026-12-29~2026-12-30 1박",
    "room": "보떼",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/72047",
@@ -4098,7 +4097,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
      "availableRoomsCount": 5,
      "matchedRoom": "보떼",
@@ -4110,7 +4109,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
      "availableRoomsCount": 1,
      "matchedRoom": "보떼",
@@ -4133,8 +4132,8 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 5,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
      "roomAvailable": false,
@@ -4143,18 +4142,18 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 5,
-     "soldOut": true,
-     "stockCount": 0,
-     "roomAvailable": false,
-     "availableRoomsCount": 0
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 1,
+     "availableRoomsCount": 1,
+     "matchHow": "unmatched",
+     "stockCount": null,
+     "roomAvailable": null
     }
    }
   },
   "busan-terrasia": {
    "base": 120000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 스테이 디럭스 - 해변까지 10초 2026-12-29~2026-12-30 1박",
    "room": "스테이 디럭스",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/47987",
@@ -4175,7 +4174,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 10,
      "availableRoomsCount": 8,
      "matchedRoom": "스테이 디럭스 - 해변까지 10초",
@@ -4188,7 +4187,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 10,
      "availableRoomsCount": 1,
      "matchedRoom": "스테이 디럭스 - 해변까지 10초",
@@ -4210,7 +4209,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 13,
      "availableRoomsCount": 10,
      "matchedRoom": "201 (오션뷰/대형테라스)",
@@ -4221,7 +4220,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 13,
      "availableRoomsCount": 1,
      "matchHow": "absent-soldout",
@@ -4253,20 +4252,18 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 5,
-     "availableRoomsCount": 5,
-     "matchedRoom": "401(오션뷰/복층/테라스)",
-     "matchHow": "compact-nobracket",
-     "stockCount": 1,
-     "roomAvailable": true,
-     "base": 119000
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 2,
+     "availableRoomsCount": 2,
+     "matchHow": "unmatched",
+     "stockCount": null,
+     "roomAvailable": null
     },
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 5,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 2,
      "soldOut": true,
      "stockCount": 0,
      "roomAvailable": false,
@@ -4286,7 +4283,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -4296,12 +4293,12 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
-     "availableRoomsCount": 1,
-     "matchHow": "unmatched",
-     "stockCount": null,
-     "roomAvailable": null
+     "soldOut": true,
+     "stockCount": 0,
+     "roomAvailable": false,
+     "availableRoomsCount": 0
     }
    }
   },
@@ -4315,7 +4312,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -4325,7 +4322,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -4346,7 +4343,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 0,
      "matchedRoom": "사천진/ 201",
@@ -4357,7 +4354,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 0,
      "matchedRoom": "사천진/ 201",
@@ -4369,7 +4366,7 @@
   },
   "gangneung-grande-mare": {
    "base": 169000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 202 오션뷰스파 2026-12-29~2026-12-30 1박",
    "room": "202 오션뷰스파",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/75935",
@@ -4390,9 +4387,9 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 7,
-     "availableRoomsCount": 5,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 6,
+     "availableRoomsCount": 6,
      "matchedRoom": "202 오션뷰스파",
      "matchHow": "exact",
      "stockCount": 1,
@@ -4403,9 +4400,9 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 7,
-     "availableRoomsCount": 3,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 6,
+     "availableRoomsCount": 1,
      "matchHow": "absent-soldout",
      "stockCount": 0,
      "roomAvailable": false
@@ -4424,7 +4421,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "soldOut": true,
      "stockCount": 0,
@@ -4434,7 +4431,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "soldOut": true,
      "stockCount": 0,
@@ -4455,7 +4452,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "soldOut": true,
      "stockCount": 0,
@@ -4465,15 +4462,15 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 2,
      "matchedRoom": "강릉채 D(신축)",
      "matchHow": "exact-nobracket",
      "stockCount": 1,
      "roomAvailable": true,
-     "base": 379000,
-     "discountPrice": 317223
+     "base": 349000,
+     "discountPrice": 292113
     }
    }
   },
@@ -4489,8 +4486,8 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 3,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 2,
      "availableRoomsCount": 2,
      "matchHow": "unmatched",
      "stockCount": null,
@@ -4499,12 +4496,12 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 3,
-     "availableRoomsCount": 1,
-     "matchHow": "unmatched",
-     "stockCount": null,
-     "roomAvailable": null
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 2,
+     "soldOut": true,
+     "stockCount": 0,
+     "roomAvailable": false,
+     "availableRoomsCount": 0
     }
    }
   },
@@ -4520,8 +4517,8 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 3,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 2,
      "availableRoomsCount": 1,
      "matchHow": "unmatched",
      "stockCount": null,
@@ -4530,9 +4527,9 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 3,
-     "availableRoomsCount": 2,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 2,
+     "availableRoomsCount": 1,
      "matchHow": "unmatched",
      "stockCount": null,
      "roomAvailable": null
@@ -4541,17 +4538,28 @@
   },
   "yeosu-tira061": {
    "base": 131000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · Eye A 풀빌라 2026-12-29~2026-12-30 1박",
    "room": "Eye A 풀빌라",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/89143",
    "discountPrice": 121830,
    "discountRate": 0.07,
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "Eye A 풀빌라",
+    "price": 114000,
+    "listPrice": null,
+    "checkedAt": "2026-12-24",
+    "checkIn": "2026-12-29",
+    "checkOut": "2026-12-30",
+    "url": "https://nol.yanolja.com/stay/domestic/10068490?adultCount=2&checkInDate=2026-12-29&checkOutDate=2026-12-30"
+   },
    "availability": {
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 13,
      "availableRoomsCount": 9,
      "matchedRoom": "Eye A 풀빌라",
@@ -4564,7 +4572,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 13,
      "availableRoomsCount": 0,
      "matchedRoom": "Eye A 풀빌라",
@@ -4572,17 +4580,6 @@
      "stockCount": 0,
      "roomAvailable": false
     }
-   },
-   "compare": {
-    "partner": "NOL",
-    "partnerFull": "NOL(야놀자)",
-    "room": "Eye A 풀빌라",
-    "price": 114000,
-    "listPrice": null,
-    "checkedAt": "2026-12-24",
-    "checkIn": "2026-12-29",
-    "checkOut": "2026-12-30",
-    "url": "https://nol.yanolja.com/stay/domestic/10068490?adultCount=2&checkInDate=2026-12-29&checkOutDate=2026-12-30"
    }
   },
   "yeosu-blueon": {
@@ -4597,9 +4594,9 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 9,
-     "availableRoomsCount": 4,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 10,
+     "availableRoomsCount": 3,
      "matchHow": "absent-soldout",
      "stockCount": 0,
      "roomAvailable": false
@@ -4607,8 +4604,8 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 9,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 10,
      "availableRoomsCount": 4,
      "matchedRoom": "SUNSET 101",
      "matchHow": "exact",
@@ -4629,7 +4626,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 12,
      "availableRoomsCount": 9,
      "matchedRoom": "디럭스303호(3층오션뷰스파,슈퍼킹침대1)",
@@ -4640,7 +4637,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 12,
      "availableRoomsCount": 0,
      "matchHow": "absent-soldout",
@@ -4661,26 +4658,22 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 11,
-     "availableRoomsCount": 6,
-     "matchedRoom": "101(기본미온수 29도 무료제공)",
-     "matchHow": "exact",
-     "stockCount": 1,
-     "roomAvailable": true,
-     "base": 169000
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 10,
+     "availableRoomsCount": 5,
+     "matchHow": "unmatched",
+     "stockCount": null,
+     "roomAvailable": null
     },
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 11,
-     "availableRoomsCount": 2,
-     "matchedRoom": "101(기본미온수 29도 무료제공)",
-     "matchHow": "exact",
-     "stockCount": 1,
-     "roomAvailable": true,
-     "base": 349000
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 10,
+     "availableRoomsCount": 1,
+     "matchHow": "unmatched",
+     "stockCount": null,
+     "roomAvailable": null
     }
    },
    "compare": {
@@ -4697,38 +4690,12 @@
   },
   "gyeongju-haseori316": {
    "base": 170000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · Villa-A2(오션뷰,7M실내수영장,독채,스파) 2026-12-29~2026-12-30 1박",
    "room": "Villa-A2(오션뷰,7M실내수영장,독채,스파)",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/83036",
-   "discountPrice": 153000,
-   "discountRate": 0.1,
-   "availability": {
-    "weekday": {
-     "checkIn": "2026-12-29",
-     "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 6,
-     "availableRoomsCount": 2,
-     "matchedRoom": "Villa-A2(오션뷰,7M실내수영장,독채,스파)",
-     "matchHow": "exact",
-     "stockCount": 1,
-     "roomAvailable": true,
-     "base": 170000,
-     "discountPrice": 153000
-    },
-    "weekend": {
-     "checkIn": "2026-12-26",
-     "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 6,
-     "availableRoomsCount": 4,
-     "matchedRoom": "Villa-A2(오션뷰,7M실내수영장,독채,스파)",
-     "matchHow": "exact",
-     "stockCount": 0,
-     "roomAvailable": false
-    }
-   },
+   "discountPrice": 128000,
+   "discountRate": 0.24,
    "compare": {
     "partner": "NOL",
     "partnerFull": "NOL(야놀자)",
@@ -4739,6 +4706,32 @@
     "checkIn": "2026-12-29",
     "checkOut": "2026-12-30",
     "url": "https://nol.yanolja.com/stay/domestic/10048170?adultCount=2&checkInDate=2026-12-29&checkOutDate=2026-12-30"
+   },
+   "availability": {
+    "weekday": {
+     "checkIn": "2026-12-29",
+     "checkOut": "2026-12-30",
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 6,
+     "availableRoomsCount": 3,
+     "matchedRoom": "Villa-A2(오션뷰,7M실내수영장,독채,스파)",
+     "matchHow": "exact",
+     "stockCount": 1,
+     "roomAvailable": true,
+     "base": 170000,
+     "discountPrice": 128000
+    },
+    "weekend": {
+     "checkIn": "2026-12-26",
+     "checkOut": "2026-12-27",
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 6,
+     "availableRoomsCount": 4,
+     "matchedRoom": "Villa-A2(오션뷰,7M실내수영장,독채,스파)",
+     "matchHow": "exact",
+     "stockCount": 0,
+     "roomAvailable": false
+    }
    }
   },
   "gyeongju-nauibom": {
@@ -4753,9 +4746,9 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 6,
-     "availableRoomsCount": 2,
+     "availableRoomsCount": 3,
      "matchedRoom": "103호",
      "matchHow": "exact",
      "stockCount": 0,
@@ -4764,9 +4757,9 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 6,
-     "availableRoomsCount": 2,
+     "availableRoomsCount": 1,
      "matchedRoom": "103호",
      "matchHow": "exact",
      "stockCount": 0,
@@ -4776,17 +4769,28 @@
   },
   "gapyeong-brook5": {
    "base": 308000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 스탠다드 303 (미온수수영장무료/복층/OTT) 2026-12-29~2026-12-30 1박",
    "room": "스탠다드 303 (미온수수영장무료/복층/OTT)",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/86281",
    "discountPrice": 141220,
    "discountRate": 0.54,
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "303 STANDARD",
+    "price": 154840,
+    "listPrice": 196000,
+    "checkedAt": "2026-12-24",
+    "checkIn": "2026-12-29",
+    "checkOut": "2026-12-30",
+    "url": "https://nol.yanolja.com/stay/domestic/10070304?adultCount=2&checkInDate=2026-12-29&checkOutDate=2026-12-30"
+   },
    "availability": {
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 19,
      "availableRoomsCount": 17,
      "matchedRoom": "스탠다드 303 (미온수수영장무료/복층/OTT)",
@@ -4799,60 +4803,23 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 19,
      "availableRoomsCount": 2,
      "matchHow": "absent-soldout",
      "stockCount": 0,
      "roomAvailable": false
     }
-   },
-   "compare": {
-    "partner": "NOL",
-    "partnerFull": "NOL(야놀자)",
-    "room": "303 STANDARD",
-    "price": 154840,
-    "listPrice": 196000,
-    "checkedAt": "2026-12-24",
-    "checkIn": "2026-12-29",
-    "checkOut": "2026-12-30",
-    "url": "https://nol.yanolja.com/stay/domestic/10070304?adultCount=2&checkInDate=2026-12-29&checkOutDate=2026-12-30"
    }
   },
   "gapyeong-raonville": {
    "base": 89000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 미니하우스(프라이빗 독채/BBQ) 2026-12-29~2026-12-30 1박",
    "room": "미니하우스(프라이빗 독채/BBQ)",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/67708",
-   "discountPrice": 68085,
-   "discountRate": 0.23,
-   "availability": {
-    "weekday": {
-     "checkIn": "2026-12-29",
-     "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 6,
-     "availableRoomsCount": 6,
-     "matchedRoom": "미니하우스(프라이빗 독채/BBQ)",
-     "matchHow": "exact",
-     "stockCount": 1,
-     "roomAvailable": true,
-     "base": 89000,
-     "discountPrice": 68085
-    },
-    "weekend": {
-     "checkIn": "2026-12-26",
-     "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 6,
-     "availableRoomsCount": 1,
-     "matchedRoom": "미니하우스(프라이빗 독채/BBQ)",
-     "matchHow": "exact",
-     "stockCount": 0,
-     "roomAvailable": false
-    }
-   },
+   "discountPrice": 74493,
+   "discountRate": 0.16,
    "compare": {
     "partner": "NOL",
     "partnerFull": "NOL(야놀자)",
@@ -4863,21 +4830,58 @@
     "checkIn": "2026-12-29",
     "checkOut": "2026-12-30",
     "url": "https://nol.yanolja.com/stay/domestic/1000112503?adultCount=2&checkInDate=2026-12-29&checkOutDate=2026-12-30"
+   },
+   "availability": {
+    "weekday": {
+     "checkIn": "2026-12-29",
+     "checkOut": "2026-12-30",
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 6,
+     "availableRoomsCount": 5,
+     "matchedRoom": "미니하우스(프라이빗 독채/BBQ)",
+     "matchHow": "exact",
+     "stockCount": 1,
+     "roomAvailable": true,
+     "base": 89000,
+     "discountPrice": 74493
+    },
+    "weekend": {
+     "checkIn": "2026-12-26",
+     "checkOut": "2026-12-27",
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 6,
+     "availableRoomsCount": 0,
+     "matchedRoom": "미니하우스(프라이빗 독채/BBQ)",
+     "matchHow": "exact",
+     "stockCount": 0,
+     "roomAvailable": false
+    }
    }
   },
   "sokcho-moreve": {
    "base": 134400,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · A201(오션뷰) 2026-12-29~2026-12-30 1박",
    "room": "A201(오션뷰)",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/68466",
    "discountPrice": null,
    "discountRate": null,
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "A201",
+    "price": 134400,
+    "listPrice": 205000,
+    "checkedAt": "2026-12-24",
+    "checkIn": "2026-12-29",
+    "checkOut": "2026-12-30",
+    "url": "https://nol.yanolja.com/stay/domestic/10047463?adultCount=2&checkInDate=2026-12-29&checkOutDate=2026-12-30"
+   },
    "availability": {
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 7,
      "availableRoomsCount": 5,
      "matchedRoom": "A201(오션뷰)",
@@ -4889,61 +4893,25 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 7,
      "availableRoomsCount": 2,
      "matchedRoom": "A201(오션뷰)",
      "matchHow": "exact",
      "stockCount": 1,
      "roomAvailable": true,
-     "base": 254200
+     "base": 197700
     }
-   },
-   "compare": {
-    "partner": "NOL",
-    "partnerFull": "NOL(야놀자)",
-    "room": "A201",
-    "price": 134400,
-    "listPrice": 205000,
-    "checkedAt": "2026-12-24",
-    "checkIn": "2026-12-29",
-    "checkOut": "2026-12-30",
-    "url": "https://nol.yanolja.com/stay/domestic/10047463?adultCount=2&checkInDate=2026-12-29&checkOutDate=2026-12-30"
    }
   },
   "sokcho-thesharp": {
-   "base": 146400,
-   "checkedAt": "2026-12-24",
+   "base": 141400,
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · A402 (오션뷰) 2026-12-29~2026-12-30 1박",
    "room": "A402 (오션뷰)",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/69714",
    "discountPrice": null,
    "discountRate": null,
-   "availability": {
-    "weekday": {
-     "checkIn": "2026-12-29",
-     "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 23,
-     "availableRoomsCount": 15,
-     "matchedRoom": "A402 (오션뷰)",
-     "matchHow": "exact",
-     "stockCount": 1,
-     "roomAvailable": true,
-     "base": 146400
-    },
-    "weekend": {
-     "checkIn": "2026-12-26",
-     "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 23,
-     "availableRoomsCount": 9,
-     "matchedRoom": "A402 (오션뷰)",
-     "matchHow": "exact",
-     "stockCount": 0,
-     "roomAvailable": false
-    }
-   },
    "compare": {
     "partner": "NOL",
     "partnerFull": "NOL(야놀자)",
@@ -4954,6 +4922,31 @@
     "checkIn": "2026-12-29",
     "checkOut": "2026-12-30",
     "url": "https://nol.yanolja.com/stay/domestic/10044747?adultCount=2&checkInDate=2026-12-29&checkOutDate=2026-12-30"
+   },
+   "availability": {
+    "weekday": {
+     "checkIn": "2026-12-29",
+     "checkOut": "2026-12-30",
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 22,
+     "availableRoomsCount": 15,
+     "matchedRoom": "A402 (오션뷰)",
+     "matchHow": "exact",
+     "stockCount": 1,
+     "roomAvailable": true,
+     "base": 141400
+    },
+    "weekend": {
+     "checkIn": "2026-12-26",
+     "checkOut": "2026-12-27",
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 22,
+     "availableRoomsCount": 8,
+     "matchedRoom": "A402 (오션뷰)",
+     "matchHow": "exact",
+     "stockCount": 0,
+     "roomAvailable": false
+    }
    }
   },
   "yangpyeong-agni": {
@@ -4968,8 +4961,8 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 9,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 8,
      "availableRoomsCount": 0,
      "matchHow": "unmatched",
      "stockCount": null,
@@ -4978,9 +4971,9 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 9,
-     "availableRoomsCount": 5,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 8,
+     "availableRoomsCount": 4,
      "matchHow": "unmatched",
      "stockCount": null,
      "roomAvailable": null
@@ -4989,7 +4982,7 @@
   },
   "yangpyeong-bluehill": {
    "base": 170000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 201호(프라이빗 무제한 BBQ) 2026-12-29~2026-12-30 1박",
    "room": "201호(프라이빗 무제한 BBQ)",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/71903",
@@ -4999,9 +4992,9 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 8,
-     "availableRoomsCount": 8,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 7,
+     "availableRoomsCount": 6,
      "matchedRoom": "201호(프라이빗 무제한 BBQ)",
      "matchHow": "exact",
      "stockCount": 1,
@@ -5012,9 +5005,9 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 8,
-     "availableRoomsCount": 2,
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 7,
+     "availableRoomsCount": 1,
      "matchHow": "absent-soldout",
      "stockCount": 0,
      "roomAvailable": false
@@ -5023,17 +5016,28 @@
   },
   "geoje-memoria": {
    "base": 249600,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 풀빌라 1호 | 독채형 · 오션뷰 · 자쿠지 2026-12-29~2026-12-30 1박",
    "room": "풀빌라 1호 | 독채형 · 오션뷰 · 자쿠지",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/84356",
    "discountPrice": 87360,
    "discountRate": 0.65,
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "풀빌라 1호",
+    "price": 87360,
+    "listPrice": 250000,
+    "checkedAt": "2026-12-24",
+    "checkIn": "2026-12-29",
+    "checkOut": "2026-12-30",
+    "url": "https://nol.yanolja.com/stay/domestic/10047152?adultCount=2&checkInDate=2026-12-29&checkOutDate=2026-12-30"
+   },
    "availability": {
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 3,
      "matchedRoom": "풀빌라 1호 | 독채형 · 오션뷰 · 자쿠지",
@@ -5046,24 +5050,13 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 3,
      "matchHow": "absent-soldout",
      "stockCount": 0,
      "roomAvailable": false
     }
-   },
-   "compare": {
-    "partner": "NOL",
-    "partnerFull": "NOL(야놀자)",
-    "room": "풀빌라 1호",
-    "price": 87360,
-    "listPrice": 250000,
-    "checkedAt": "2026-12-24",
-    "checkIn": "2026-12-29",
-    "checkOut": "2026-12-30",
-    "url": "https://nol.yanolja.com/stay/domestic/10047152?adultCount=2&checkInDate=2026-12-29&checkOutDate=2026-12-30"
    }
   },
   "geoje-lesoleil": {
@@ -5078,7 +5071,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
      "availableRoomsCount": 4,
      "matchHow": "absent-soldout",
@@ -5088,9 +5081,9 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
-     "availableRoomsCount": 3,
+     "availableRoomsCount": 2,
      "matchedRoom": "301 (오션뷰,무료스파,개별바베큐,무료조식)",
      "matchHow": "exact",
      "stockCount": 1,
@@ -5102,17 +5095,28 @@
   },
   "jeju-windmill108": {
    "base": 195000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 201호(오션뷰,개별수영장/스파,미온수무료) 2026-12-29~2026-12-30 1박",
    "room": "201호(오션뷰,개별수영장/스파,미온수무료)",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/84746",
    "discountPrice": 181350,
    "discountRate": 0.07,
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "201 - 오션뷰, 온수풀무료",
+    "price": 156000,
+    "listPrice": 195000,
+    "checkedAt": "2026-12-24",
+    "checkIn": "2026-12-29",
+    "checkOut": "2026-12-30",
+    "url": "https://nol.yanolja.com/stay/domestic/1000109418?adultCount=2&checkInDate=2026-12-29&checkOutDate=2026-12-30"
+   },
    "availability": {
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
      "availableRoomsCount": 5,
      "matchedRoom": "201호(오션뷰,개별수영장/스파,미온수무료)",
@@ -5125,24 +5129,13 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
-     "availableRoomsCount": 1,
+     "availableRoomsCount": 0,
      "matchHow": "absent-soldout",
      "stockCount": 0,
      "roomAvailable": false
     }
-   },
-   "compare": {
-    "partner": "NOL",
-    "partnerFull": "NOL(야놀자)",
-    "room": "201 - 오션뷰, 온수풀무료",
-    "price": 156000,
-    "listPrice": 195000,
-    "checkedAt": "2026-12-24",
-    "checkIn": "2026-12-29",
-    "checkOut": "2026-12-30",
-    "url": "https://nol.yanolja.com/stay/domestic/1000109418?adultCount=2&checkInDate=2026-12-29&checkOutDate=2026-12-30"
    }
   },
   "jeju-garawolla": {
@@ -5157,7 +5150,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -5167,7 +5160,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "가라월라",
@@ -5180,17 +5173,28 @@
   },
   "yangyang-ecohaim": {
    "base": 115000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 파멜라 2026-12-29~2026-12-30 1박",
    "room": "파멜라",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/73300",
    "discountPrice": 103500,
    "discountRate": 0.1,
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "파멜라",
+    "price": 99000,
+    "listPrice": 110000,
+    "checkedAt": "2026-12-24",
+    "checkIn": "2026-12-29",
+    "checkOut": "2026-12-30",
+    "url": "https://nol.yanolja.com/stay/domestic/3003864?adultCount=2&checkInDate=2026-12-29&checkOutDate=2026-12-30"
+   },
    "availability": {
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 11,
      "availableRoomsCount": 10,
      "matchedRoom": "파멜라",
@@ -5203,63 +5207,23 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 11,
-     "availableRoomsCount": 6,
-     "matchedRoom": "파멜라",
-     "matchHow": "exact",
-     "stockCount": 1,
-     "roomAvailable": true,
-     "base": 145000,
-     "discountPrice": 118755
+     "availableRoomsCount": 5,
+     "matchHow": "absent-soldout",
+     "stockCount": 0,
+     "roomAvailable": false
     }
-   },
-   "compare": {
-    "partner": "NOL",
-    "partnerFull": "NOL(야놀자)",
-    "room": "파멜라",
-    "price": 99000,
-    "listPrice": 110000,
-    "checkedAt": "2026-12-24",
-    "checkIn": "2026-12-29",
-    "checkOut": "2026-12-30",
-    "url": "https://nol.yanolja.com/stay/domestic/3003864?adultCount=2&checkInDate=2026-12-29&checkOutDate=2026-12-30"
    }
   },
   "pohang-madameanette": {
    "base": 89000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · D타입 (30도 미온수 무료이벤트) 2026-12-29~2026-12-30 1박",
    "room": "D타입 (30도 미온수 무료이벤트)",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/79043",
    "discountPrice": null,
    "discountRate": null,
-   "availability": {
-    "weekday": {
-     "checkIn": "2026-12-29",
-     "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 8,
-     "availableRoomsCount": 7,
-     "matchedRoom": "D타입 (30도 미온수 무료이벤트)",
-     "matchHow": "exact",
-     "stockCount": 3,
-     "roomAvailable": true,
-     "base": 89000
-    },
-    "weekend": {
-     "checkIn": "2026-12-26",
-     "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
-     "totalRoomsCount": 8,
-     "availableRoomsCount": 6,
-     "matchedRoom": "D타입 (30도 미온수 무료이벤트)",
-     "matchHow": "exact",
-     "stockCount": 2,
-     "roomAvailable": true,
-     "base": 233240
-    }
-   },
    "compare": {
     "partner": "NOL",
     "partnerFull": "NOL(야놀자)",
@@ -5270,21 +5234,58 @@
     "checkIn": "2026-12-29",
     "checkOut": "2026-12-30",
     "url": "https://nol.yanolja.com/stay/domestic/10052525?adultCount=2&checkInDate=2026-12-29&checkOutDate=2026-12-30"
+   },
+   "availability": {
+    "weekday": {
+     "checkIn": "2026-12-29",
+     "checkOut": "2026-12-30",
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 8,
+     "availableRoomsCount": 7,
+     "matchedRoom": "D타입 (30도 미온수 무료이벤트)",
+     "matchHow": "exact",
+     "stockCount": 1,
+     "roomAvailable": true,
+     "base": 89000
+    },
+    "weekend": {
+     "checkIn": "2026-12-26",
+     "checkOut": "2026-12-27",
+     "checkedAt": "2026-12-25",
+     "totalRoomsCount": 8,
+     "availableRoomsCount": 6,
+     "matchedRoom": "D타입 (30도 미온수 무료이벤트)",
+     "matchHow": "exact",
+     "stockCount": 2,
+     "roomAvailable": true,
+     "base": 233240
+    }
    }
   },
   "gongju-solhyang": {
    "base": 200000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 행복-원룸 온돌형 2026-12-29~2026-12-30 1박",
    "room": "행복-원룸 온돌형",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/7096",
    "discountPrice": null,
    "discountRate": null,
+   "compare": {
+    "partner": "NOL",
+    "partnerFull": "NOL(야놀자)",
+    "room": "행복",
+    "price": 200000,
+    "listPrice": null,
+    "checkedAt": "2026-12-24",
+    "checkIn": "2026-12-29",
+    "checkOut": "2026-12-30",
+    "url": "https://nol.yanolja.com/stay/domestic/3017098?adultCount=2&checkInDate=2026-12-29&checkOutDate=2026-12-30"
+   },
    "availability": {
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 12,
      "availableRoomsCount": 12,
      "matchedRoom": "행복-원룸 온돌형",
@@ -5296,7 +5297,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 12,
      "availableRoomsCount": 11,
      "matchedRoom": "행복-원룸 온돌형",
@@ -5305,17 +5306,6 @@
      "roomAvailable": true,
      "base": 350000
     }
-   },
-   "compare": {
-    "partner": "NOL",
-    "partnerFull": "NOL(야놀자)",
-    "room": "행복",
-    "price": 200000,
-    "listPrice": null,
-    "checkedAt": "2026-12-24",
-    "checkIn": "2026-12-29",
-    "checkOut": "2026-12-30",
-    "url": "https://nol.yanolja.com/stay/domestic/3017098?adultCount=2&checkInDate=2026-12-29&checkOutDate=2026-12-30"
    }
   },
   "taean-caret": {
@@ -5330,7 +5320,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 8,
      "availableRoomsCount": 6,
      "matchedRoom": "A",
@@ -5341,7 +5331,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 8,
      "availableRoomsCount": 0,
      "matchedRoom": "A",
@@ -5353,7 +5343,7 @@
   },
   "hongcheon-heritis": {
    "base": 230000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 하이드어웨이 독채풀빌라1 (전용풀장+정원+고급욕조) 2026-12-29~2026-12-30 1박",
    "room": "하이드어웨이 독채풀빌라1 (전용풀장+정원+고급욕조)",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/7116",
@@ -5363,7 +5353,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
      "availableRoomsCount": 5,
      "matchedRoom": "하이드어웨이 독채풀빌라1 (전용풀장+정원+고급욕조)",
@@ -5375,7 +5365,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
      "availableRoomsCount": 1,
      "matchHow": "absent-soldout",
@@ -5386,7 +5376,7 @@
   },
   "chuncheon-onda": {
    "base": 230000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 리오 2026-12-29~2026-12-30 1박",
    "room": "리오",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/69066",
@@ -5396,7 +5386,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 3,
      "matchedRoom": "리오",
@@ -5409,7 +5399,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 0,
      "matchedRoom": "리오",
@@ -5431,7 +5421,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 0,
      "matchHow": "absent-soldout",
@@ -5441,7 +5431,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 0,
      "matchedRoom": "[리버뷰] 자쿠지1",
@@ -5463,20 +5453,18 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
-     "availableRoomsCount": 2,
+     "availableRoomsCount": 1,
      "matchedRoom": "별(독채 실내 온수풀)",
      "matchHow": "exact",
-     "stockCount": 1,
-     "roomAvailable": true,
-     "base": 300000,
-     "discountPrice": 260000
+     "stockCount": 0,
+     "roomAvailable": false
     },
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 0,
      "matchedRoom": "별(독채 실내 온수풀)",
@@ -5488,7 +5476,7 @@
   },
   "yangyang-cordelia": {
    "base": 130000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 203 아라 (스파) 2026-12-29~2026-12-30 1박",
    "room": "203 아라 (스파)",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/84896",
@@ -5498,7 +5486,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 11,
      "availableRoomsCount": 8,
      "matchedRoom": "203 아라 (스파)",
@@ -5511,7 +5499,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 11,
      "availableRoomsCount": 0,
      "matchedRoom": "203 아라 (스파)",
@@ -5533,7 +5521,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 0,
      "matchHow": "absent-soldout",
@@ -5543,7 +5531,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 0,
      "matchedRoom": "302 ふゆ (겨울)",
@@ -5565,7 +5553,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 2,
      "matchHow": "unmatched",
@@ -5575,7 +5563,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 0,
      "matchHow": "unmatched",
@@ -5596,7 +5584,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 2,
      "matchedRoom": "201호(커플,직계 가족만 가능 두 커플 입실 불가)",
@@ -5607,7 +5595,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 1,
      "matchHow": "absent-soldout",
@@ -5618,7 +5606,7 @@
   },
   "damyang-thegonggam": {
    "base": 200000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 더공감 A동_풀빌라 2026-12-29~2026-12-30 1박",
    "room": "더공감 A동_풀빌라",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/87551",
@@ -5628,7 +5616,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
      "availableRoomsCount": 5,
      "matchedRoom": "더공감 A동_풀빌라",
@@ -5640,9 +5628,9 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
-     "availableRoomsCount": 2,
+     "availableRoomsCount": 1,
      "matchHow": "absent-soldout",
      "stockCount": 0,
      "roomAvailable": false
@@ -5651,7 +5639,7 @@
   },
   "andong-mulgil": {
    "base": 230000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 독채 2026-12-29~2026-12-30 1박",
    "room": "독채",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/79224",
@@ -5661,7 +5649,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "독채",
@@ -5673,7 +5661,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "soldOut": true,
      "stockCount": 0,
@@ -5694,7 +5682,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 3,
      "matchHow": "unmatched",
@@ -5704,7 +5692,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 2,
      "matchHow": "unmatched",
@@ -5725,7 +5713,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
      "availableRoomsCount": 2,
      "matchHow": "absent-soldout",
@@ -5735,7 +5723,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 5,
      "availableRoomsCount": 2,
      "matchedRoom": "301호",
@@ -5747,7 +5735,7 @@
   },
   "tongyeong-tongyeongga": {
    "base": 350000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · VILLA 101 2026-12-29~2026-12-30 1박",
    "room": "VILLA 101",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/86143",
@@ -5757,7 +5745,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
      "availableRoomsCount": 3,
      "matchedRoom": "VILLA 101",
@@ -5769,9 +5757,9 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 3,
-     "availableRoomsCount": 1,
+     "availableRoomsCount": 0,
      "matchedRoom": "VILLA 101",
      "matchHow": "exact",
      "stockCount": 0,
@@ -5781,7 +5769,7 @@
   },
   "goseong-hwigye": {
    "base": 340000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 휘계스테이(수영장/자쿠지) 2026-12-29~2026-12-30 1박",
    "room": "휘계스테이 (수영장/자쿠지)",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/74279",
@@ -5791,7 +5779,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "휘계스테이(수영장/자쿠지)",
@@ -5803,7 +5791,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "휘계스테이(수영장/자쿠지)",
@@ -5816,7 +5804,7 @@
   },
   "goseong-ayatb": {
    "base": 179000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 305 (욕조룸) 2026-12-29~2026-12-30 1박",
    "room": "305 (욕조룸)",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/87316",
@@ -5826,7 +5814,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
      "availableRoomsCount": 4,
      "matchedRoom": "305 (욕조룸)",
@@ -5839,9 +5827,9 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 4,
-     "availableRoomsCount": 2,
+     "availableRoomsCount": 1,
      "matchHow": "absent-soldout",
      "stockCount": 0,
      "roomAvailable": false
@@ -5850,7 +5838,7 @@
   },
   "ganghwa-lilistay": {
    "base": 493000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · STAY3 (대형히노끼탕 / 야외테라스) 2026-12-29~2026-12-30 1박",
    "room": "STAY3 (대형히노끼탕 / 야외테라스)",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/79754",
@@ -5860,7 +5848,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 6,
      "availableRoomsCount": 6,
      "matchedRoom": "STAY3 (대형히노끼탕 / 야외테라스)",
@@ -5873,9 +5861,9 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 6,
-     "availableRoomsCount": 4,
+     "availableRoomsCount": 3,
      "matchedRoom": "STAY3 (대형히노끼탕 / 야외테라스)",
      "matchHow": "exact",
      "stockCount": 0,
@@ -5895,7 +5883,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "soldOut": true,
      "stockCount": 0,
@@ -5905,20 +5893,20 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 2,
      "matchedRoom": "풀장 미사용-B(객실만 이용)",
      "matchHow": "exact",
      "stockCount": 1,
      "roomAvailable": true,
-     "base": 560000
+     "base": 530000
     }
    }
   },
   "gongju-chaeonjae": {
    "base": 270000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 101호 2026-12-29~2026-12-30 1박",
    "room": "101호",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/90232",
@@ -5928,7 +5916,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 7,
      "availableRoomsCount": 7,
      "matchedRoom": "101호",
@@ -5940,7 +5928,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 7,
      "soldOut": true,
      "stockCount": 0,
@@ -5951,7 +5939,7 @@
   },
   "suncheon-hey42": {
    "base": 179000,
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "priceBasis": "여기어때 평일 공개 판매가(비로그인 방문자 표시가) 기준 · 프라이빗 하우스 HEY.42 2026-12-29~2026-12-30 1박",
    "room": "프라이빗 하우스 HEY.42",
    "sourceUrl": "https://www.yeogi.com/domestic-accommodations/58292",
@@ -5961,7 +5949,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 1,
      "matchedRoom": "프라이빗 하우스 HEY.42",
@@ -5974,7 +5962,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 1,
      "availableRoomsCount": 0,
      "matchedRoom": "프라이빗 하우스 HEY.42",
@@ -5996,7 +5984,7 @@
     "weekday": {
      "checkIn": "2026-12-29",
      "checkOut": "2026-12-30",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "soldOut": true,
      "stockCount": 0,
@@ -6006,7 +5994,7 @@
     "weekend": {
      "checkIn": "2026-12-26",
      "checkOut": "2026-12-27",
-     "checkedAt": "2026-12-24",
+     "checkedAt": "2026-12-25",
      "totalRoomsCount": 2,
      "availableRoomsCount": 2,
      "matchHow": "unmatched",
